@@ -1,0 +1,98 @@
+[
+  {
+    "id": "36ca50e0dca3803d9478df1dd5bf08ab",
+    "title": "Create a Test",
+    "slug": "create-a-test",
+    "category": "Tests",
+    "categorySlug": "tests",
+    "order": 0,
+    "description": "Create tests in HackerRank to assess candidates for specific skills, experience levels, or job roles.",
+    "seoTitle": "",
+    "lastEditedTime": "2026-05-26T15:04:56.925Z",
+    "filename": "create-a-test.md"
+  },
+  {
+    "id": "35fa50e0dca38171bc17eec18b2dafcf",
+    "title": "Configure Report Settings",
+    "slug": "configure-report-settings",
+    "category": "Reports",
+    "categorySlug": "reports",
+    "order": 0,
+    "description": "Customize the fields included in CSV reports generated for candidates.",
+    "seoTitle": "",
+    "lastEditedTime": "2026-05-13T11:21:30.521Z",
+    "filename": "configure-report-settings.md"
+  },
+  {
+    "id": "360a50e0dca3815e8b1df7944834d599",
+    "title": "Greenhouse – HackerRank Chakra AI Interview Integration Guide",
+    "slug": "greenhouse-chakra-ai-interview",
+    "category": "Integrations",
+    "categorySlug": "integrations",
+    "order": 0,
+    "description": "Add AI-powered interview assessments as a stage in your Greenhouse hiring pipeline.",
+    "seoTitle": "",
+    "lastEditedTime": "2026-05-14T07:02:39.522Z",
+    "filename": "greenhouse-chakra-ai-interview.md"
+  },
+  {
+    "id": "360a50e0dca381faab3ccee6897d700e",
+    "title": "Ashby – HackerRank Chakra AI Interview Integration Guide",
+    "slug": "ashby-chakra-ai-interview",
+    "category": "Integrations",
+    "categorySlug": "integrations",
+    "order": 1,
+    "description": "Add AI-powered interview assessments as an activity in your Ashby interview plan.",
+    "seoTitle": "",
+    "lastEditedTime": "2026-05-14T07:02:00.245Z",
+    "filename": "ashby-chakra-ai-interview.md"
+  },
+  {
+    "id": "36ba50e0dca381c29306eed9deb6d177",
+    "title": "Workday – HackerRank Interviews Configuration Guide",
+    "slug": "workday-interviews-configuration",
+    "category": "Integrations",
+    "categorySlug": "integrations",
+    "order": 2,
+    "description": "Configure the Workday integration for HackerRank Interviews.",
+    "seoTitle": "",
+    "lastEditedTime": "2026-05-25T08:10:44.255Z",
+    "filename": "workday-interviews-configuration.md"
+  },
+  {
+    "id": "365a50e0dca381b59721cd658290efe1",
+    "title": "LSP Functionalities in HackerRank Coding Environments",
+    "slug": "lsp-functionalities",
+    "category": "Platform",
+    "categorySlug": "platform",
+    "order": 0,
+    "description": "Language Server Protocol features available across HackerRank coding environments.",
+    "seoTitle": "",
+    "lastEditedTime": "2026-05-19T06:41:58.766Z",
+    "filename": "lsp-functionalities.md"
+  },
+  {
+    "id": "367a50e0dca38062aad6f4c8d78e3fb4",
+    "title": "Accessibility Exclusions",
+    "slug": "accessibility-exclusions",
+    "category": "Platform",
+    "categorySlug": "platform",
+    "order": 1,
+    "description": "Experiences and components outside HackerRank's current accessibility conformance scope.",
+    "seoTitle": "",
+    "lastEditedTime": "2026-05-21T13:16:26.768Z",
+    "filename": "accessibility-exclusions.md"
+  },
+  {
+    "id": "367a50e0dca380e6ae12f92986bde32e",
+    "title": "Responsible AI Whitepaper – GTM Dipstick Questionnaire",
+    "slug": "responsible-ai-gtm-questionnaire",
+    "category": "AI & Compliance",
+    "categorySlug": "ai-and-compliance",
+    "order": 0,
+    "description": "GTM team feedback on HackerRank's Responsible AI whitepaper for customer-facing scenarios.",
+    "seoTitle": "",
+    "lastEditedTime": "2026-05-21T09:25:35.154Z",
+    "filename": "responsible-ai-gtm-questionnaire.md"
+  }
+]
